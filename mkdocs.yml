@@ -1,0 +1,16 @@
+site_name: Proyecto Intermodular - Aparcamientos Libres
+site_description: Documentación técnica del proyecto de consulta de aparcamientos libres en ciudad (2.º ASIR)
+site_author: zIttai384
+site_url: https://zittai384.github.io/proyecto-intermodular/
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+nav:
+  - Inicio: index.md
+  - Entorno tecnológico: entorno-tecnologico.md
