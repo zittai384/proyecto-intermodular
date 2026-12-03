@@ -1,26 +1,20 @@
-# SmartPark Crevillent · Proyecto Intermodular (2.º ASIR)
+# AparcaTalavera · Proyecto Intermodular (2.º ASIR)
 
-Bienvenido a la memoria técnica del **Proyecto Intermodular de 2.º ASIR** (*Administración de Sistemas Informáticos en Red*).
+## Portada
 
-| Campo | Detalle |
+| Dato | Información |
 | --- | --- |
-| **Título del proyecto** | **SmartPark Crevillent**: Aplicación web para la consulta de aparcamientos libres en la ciudad |
-| **Ciclo formativo** | 2.º ASIR |
-| **Localidad de aplicación** | Crevillent (Alicante) |
-| **Autor** | `zIttai384` |
+| **Título del proyecto** | **AparcaTalavera**: Plataforma web sencilla para consultar aparcamientos libres en Talavera de la Reina |
+| **Alumno** | `zIttai384` |
+| **Ciclo formativo** | 2.º ASIR (Administración de Sistemas Informáticos en Red) |
+| **Localidad** | Talavera de la Reina (Toledo) |
+| **Fecha** | Diciembre de 2026 |
 | **Repositorio** | [zittai384/proyecto-intermodular](https://github.com/zittai384/proyecto-intermodular) |
 
-## Resumen ejecutivo
+## Resumen y caracterización del reto
 
-El proyecto plantea el análisis, diseño, despliegue y administración de una plataforma web orientada a **consultar en tiempo real las plazas de aparcamiento libres en Crevillent**. A través de un mapa interactivo y una arquitectura basada en contenedores **Docker**, los conductores pueden conocer antes de desplazarse qué parkings y zonas habilitadas disponen de plazas libres, reduciendo el tráfico de agitación y facilitando la movilidad urbana.
+**AparcaTalavera** es un proyecto de infraestructura y desarrollo web pensado para facilitar la consulta en tiempo real de las plazas de aparcamiento libres en los principales parkings y zonas de estacionamiento de **Talavera de la Reina** (Toledo).
 
-## Estructura de la memoria técnica
+Actualmente, en las zonas céntricas y comerciales de Talavera de la Reina (entorno de la calle San Francisco, Corredera del Cristo, Trinidad, avenida Pío XII o recinto ferial en fechas señaladas), los conductores pierden tiempo dando vueltas en busca de aparcamiento por no disponer de un sitio unificado donde ver si quedan plazas libres. Al mismo tiempo, la entidad gestora ficticia del servicio carece de una infraestructura propia centralizada, servidores web, base de datos ni mecanismos de seguridad y copias de seguridad.
 
-1. **Definición del proyecto (Tarea 1)**:
-   - [Elección de propuesta](eleccion-propuesta.md): comparativa de las dos propuestas iniciales y justificación de la elegida.
-   - [1.1 Caracterización del reto (RA1.1)](ra1-1-caracterizacion-reto.md): título, contexto organizativo, problemática, objetivos y mapa de interesados.
-   - [1.2 Análisis del contexto (RA1.2)](ra1-2-analisis-contexto.md): contexto empresarial, tecnológico, de mercado, social/geográfico de Crevillent y análisis DAFO.
-   - [1.3 Definición del alcance (RA1.3)](ra1-3-alcance.md): alcance funcional, técnico, temporal, de recursos y elección de plataforma (**Docker**).
-   - [1.4 Requisitos y trazabilidad (RA1.4)](ra1-4-requisitos.md): requisitos funcionales, no funcionales, de negocio, cobertura por módulos ASIR y matriz de trazabilidad.
-2. **Entorno tecnológico (Tarea 2)**:
-   - [2. Entorno tecnológico](entorno-tecnologico.md): sistemas operativos, herramientas, tecnologías, servicios necesarios y decisiones técnicas iniciales.
+El reto consiste en diseñar e implantar desde cero una **infraestructura de sistemas y una aplicación web sencilla**, desplegada mediante **contenedores Docker** sobre **Linux**, con servidor web **Apache**, aplicación en **PHP** y base de datos **MySQL/MariaDB**. Desde una página web adaptable a móvil (*responsive*), cualquier conductor podrá consultar los aparcamientos disponibles y sus plazas libres, mientras que un operador autorizado podrá actualizar la ocupación desde un panel sencillo, todo ello protegido con **HTTPS**, aislamiento de red en Docker y **copias de seguridad automáticas**.
