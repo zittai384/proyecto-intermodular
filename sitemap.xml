@@ -2,30 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://zittai384.github.io/proyecto-intermodular/</loc>
-         <lastmod>2026-12-02</lastmod>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-         <loc>https://zittai384.github.io/proyecto-intermodular/eleccion-propuesta/</loc>
-         <lastmod>2026-12-02</lastmod>
+         <loc>https://zittai384.github.io/proyecto-intermodular/01_introduccion/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/02_marco_tecnologico/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/03_desarrollo/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/04_resultados/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/05_conclusiones/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/06_bibliografia/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://zittai384.github.io/proyecto-intermodular/07_anexos/</loc>
+         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
          <loc>https://zittai384.github.io/proyecto-intermodular/entorno-tecnologico/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://zittai384.github.io/proyecto-intermodular/ra1-1-caracterizacion-reto/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://zittai384.github.io/proyecto-intermodular/ra1-2-analisis-contexto/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://zittai384.github.io/proyecto-intermodular/ra1-3-alcance/</loc>
-         <lastmod>2026-12-02</lastmod>
-    </url>
-    <url>
-         <loc>https://zittai384.github.io/proyecto-intermodular/ra1-4-requisitos/</loc>
-         <lastmod>2026-12-02</lastmod>
+         <lastmod>2026-12-03</lastmod>
     </url>
 </urlset>
